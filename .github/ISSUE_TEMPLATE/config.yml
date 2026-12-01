@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security vulnerability
+    url: https://altumptic.com/security
+    about: Please report vulnerabilities privately, not as a public issue.
+  - name: Ask a question or share an idea
+    url: https://discord.gg/zVrANUWeYa
+    about: Questions and ideas are better in the community chat than in an issue.
