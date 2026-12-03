@@ -5,7 +5,7 @@ This policy covers every Altumptic repository that has no SECURITY.md of its own
 ## Reporting a vulnerability
 
 - **GitHub:** use private vulnerability reporting in the affected repository (Security, then Report a vulnerability) where it is enabled, or [this repository's form](https://github.com/Altumptic/.github/security/advisories/new) if you are not sure which project is affected.
-- **Email:** thefear078@gmail.com. Encrypt with the PGP key at <https://altumptic.com/.well-known/pgp-key.txt>, fingerprint `117BA978F33280B512EE84B5D2783C4FDE430CA6`.
+- **Email:** altumptic@gmail.com. Encrypt with the PGP key at <https://altumptic.com/.well-known/pgp-key.txt>, fingerprint `117BA978F33280B512EE84B5D2783C4FDE430CA6`.
 - **Machine-readable contact:** <https://altumptic.com/.well-known/security.txt>
 
 Do not open public issues for security vulnerabilities.
