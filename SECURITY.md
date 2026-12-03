@@ -1,38 +1,33 @@
-# Security Policy — Altumptic
+# Security policy: Altumptic
 
-## Reporting a Vulnerability
+This policy covers every Altumptic repository that has no SECURITY.md of its own. The full policy, with scope and safe harbour, is at [altumptic.com/security](https://altumptic.com/security).
 
-If you discover a security vulnerability in any Altumptic project,
-please report it responsibly:
+## Reporting a vulnerability
 
-- **GitHub**: Use [GitHub Security Advisories](https://github.com/Altumptic/.github/security/advisories/new)
-- **Twitter/X**: [@thefear078](https://x.com/thefear078)
+- **GitHub:** use private vulnerability reporting in the affected repository (Security, then Report a vulnerability) where it is enabled, or [this repository's form](https://github.com/Altumptic/.github/security/advisories/new) if you are not sure which project is affected.
+- **Email:** altumptic@gmail.com. Encrypt with the PGP key at <https://altumptic.com/.well-known/pgp-key.txt>, fingerprint `117BA978F33280B512EE84B5D2783C4FDE430CA6`.
+- **Machine-readable contact:** <https://altumptic.com/.well-known/security.txt>
 
-**Do NOT** open public issues for security vulnerabilities.
+Do not open public issues for security vulnerabilities.
 
-## Supported Versions
+## What to expect
 
-Only the latest release of each project is supported with security updates.
+| Step | Target |
+|------|--------|
+| Acknowledgement | within 3 business days |
+| First assessment and severity | within 10 business days |
+| Fix or mitigation | as fast as severity demands, normally within 90 days |
 
-## Response Timeline
+These are targets, not guarantees, and they match the policy at altumptic.com/security.
 
-| Step | Timeline |
-|------|----------|
-| Acknowledgment | 48 hours |
-| Initial Assessment | 7 days |
-| Patch Release | 90 days |
+## Supported versions
 
-## Authorship & Brand
+Each product states its supported versions in its own SECURITY.md. The rules are in the Altumptic Product Security Baseline: [altumptic.com/standards](https://altumptic.com/standards).
 
-All Altumptic projects are created and maintained by
-**[@thefear078](https://github.com/thefear078)** (© Altumptic).
+## Repository protection
 
-Unauthorized use of the Altumptic brand, logo, or identity is prohibited.
+Checked on 3 December 2026: the main branches of LemonSees, paranoia and this repository require a reviewed pull request, signed commits and a linear history, for administrators too; force pushes and branch deletion are blocked. Other repositories may differ.
 
-## Security Best Practices
+## Authorship and brand
 
-- All commits must be signed (`--gpg-sign` or `--signoff`).
-- Branch protection rules are enforced on all production branches.
-- PR reviews are required before merging.
-- Force pushes and branch deletions are blocked.
-- Dependabot alerts and secret scanning are enabled.
+Altumptic projects are created and maintained by [@thefear078](https://github.com/thefear078). Unauthorised use of the Altumptic name, logo or identity is not permitted.
