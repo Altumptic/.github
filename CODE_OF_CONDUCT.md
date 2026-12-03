@@ -23,7 +23,7 @@ community a harassment-free experience for everyone.
 
 Community leaders ([@thefear078](https://github.com/thefear078)) are responsible
 for enforcing this Code of Conduct. Report violations by email to
-thefear078@gmail.com; reports are kept confidential.
+altumptic@gmail.com; reports are kept confidential.
 
 ## Attribution
 
