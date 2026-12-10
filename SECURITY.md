@@ -22,7 +22,7 @@ These are targets, not guarantees, and they match the policy at altumptic.com/se
 
 ## Supported versions
 
-Each product states its supported versions in its own SECURITY.md. The rules are in the Altumptic Product Security Baseline: [altumptic.com/standards](https://altumptic.com/standards).
+Each product states its supported versions in its own SECURITY.md. The rules are in Strata, the Altumptic Product Security Baseline: [altumptic.com/standards](https://altumptic.com/standards).
 
 ## Repository protection
 
