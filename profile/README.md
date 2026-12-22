@@ -31,4 +31,4 @@ Please report privately, not in a public issue: use **Report a vulnerability** o
 
 ## Official channels
 
-Only these speak for Altumptic: [altumptic.com](https://altumptic.com), this GitHub organisation, [Telegram @altumptic](https://t.me/altumptic), [Discord](https://discord.gg/ZHfmw87age) and [Product Hunt](https://www.producthunt.com/@altumptic). The founder, [thefear](https://github.com/thefear078), is also on [Bluesky](https://bsky.app/profile/thefear078.bsky.social). We never ask for seed phrases, private keys or payments in messages.
+Only these speak for Altumptic: [altumptic.com](https://altumptic.com), this GitHub organisation, [Telegram @altumptic](https://t.me/altumptic), [Discord](https://discord.gg/KS2P3a8DNs) and [Product Hunt](https://www.producthunt.com/@altumptic). The founder, [thefear](https://github.com/thefear078), is also on [Bluesky](https://bsky.app/profile/thefear078.bsky.social). We never ask for seed phrases, private keys or payments in messages.
