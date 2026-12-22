@@ -14,9 +14,9 @@ More control over your own digital security.
 
 | Product | What it is | Licence |
 | --- | --- | --- |
-| [**Paranoia**](https://github.com/Altumptic/paranoia) | Local-first reverse engineering platform: disassembly, control-flow graphs and pseudocode for PE, ELF and Mach-O on a Rust engine. Nothing is uploaded. | Apache-2.0 |
-| [**LemonSees**](https://github.com/Altumptic/LemonSees) | Agentless security monitor for small Linux fleets over SSH. Nothing is installed on the servers. | MIT |
-| [**Phobia Wallet**](https://github.com/thefear078/Phobia-Wallet) | Self-custody crypto wallet: keys stay on your device, traffic can go through Tor, no account. | MIT |
+| [**Terrako**](https://github.com/Altumptic/Terrako) (was Paranoia) | Local-first reverse engineering platform: disassembly, control-flow graphs and pseudocode for PE, ELF and Mach-O on a Rust engine. Nothing is uploaded. | Apache-2.0 |
+| [**Glinko**](https://github.com/Altumptic/Glinko) (was LemonSees) | Agentless security monitor for small Linux fleets over SSH. Nothing is installed on the servers. | MIT |
+| [**Noro**](https://github.com/Altumptic/Noro) (was Phobia Wallet) | Self-custody crypto wallet: keys stay on your device, traffic can go through Tor, no account. | MIT |
 | [**Skytropic**](https://skytropic.space) | Remote MCP server that keeps the state of a coding task across agents, so you can stop in Claude Code and continue in Cursor. Hosted service. | Commercial |
 
 ## How we work
@@ -31,4 +31,4 @@ Please report privately, not in a public issue: use **Report a vulnerability** o
 
 ## Official channels
 
-Only these speak for Altumptic: [altumptic.com](https://altumptic.com), this GitHub organisation, [Telegram @altumptic](https://t.me/altumptic), [Discord](https://discord.gg/zVrANUWeYa), [Product Hunt](https://www.producthunt.com/@altumptic) and [Instagram](https://www.instagram.com/altumptic). The founder, [thefear](https://github.com/thefear078), is also on [Bluesky](https://bsky.app/profile/thefear078.bsky.social). We never ask for seed phrases, private keys or payments in messages.
+Only these speak for Altumptic: [altumptic.com](https://altumptic.com), this GitHub organisation, [Telegram @altumptic](https://t.me/altumptic), [Discord](https://discord.gg/ZHfmw87age) and [Product Hunt](https://www.producthunt.com/@altumptic). The founder, [thefear](https://github.com/thefear078), is also on [Bluesky](https://bsky.app/profile/thefear078.bsky.social). We never ask for seed phrases, private keys or payments in messages.

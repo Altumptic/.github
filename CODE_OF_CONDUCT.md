@@ -22,8 +22,8 @@ community a harassment-free experience for everyone.
 ## Enforcement
 
 Community leaders ([@thefear078](https://github.com/thefear078)) are responsible
-for enforcing this Code of Conduct. Violations may be reported via GitHub issues
-in the [community](https://github.com/Altumptic/community) repository.
+for enforcing this Code of Conduct. Report violations by email to
+altumptic@gmail.com; reports are kept confidential.
 
 ## Attribution
 

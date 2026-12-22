@@ -29,7 +29,7 @@ Only the latest release of each product receives security fixes.
 
 ## How the repositories are protected
 
-- The default branches of Paranoia, LemonSees and this repository require signed commits, a reviewed pull request and linear history, and block force pushes and deletions; the rules apply to administrators too.
+- The default branches of Terrako, Glinko and this repository require signed commits, a reviewed pull request and linear history, and block force pushes and deletions; the rules apply to administrators too.
 - Secret scanning with push protection, Dependabot alerts and Dependabot security updates are on for the public repositories.
 - Workflows run with read-only tokens unless a job declares more.
 - Private repositories on a free GitHub plan cannot use branch protection or secret scanning. They hold no customer data and are not a release channel.
@@ -38,4 +38,4 @@ Releases are verified with checksums, a Sigstore signature and build provenance;
 
 ## Brand
 
-Altumptic projects are created and maintained by [@thefear078](https://github.com/thefear078). Only the channels listed in [the organisation profile](https://github.com/Altumptic) speak for the lab.
+Altumptic projects are made by LVS, the team behind the brand. Only the channels listed in [the organisation profile](https://github.com/Altumptic) speak for the lab.

@@ -15,7 +15,7 @@ Thank you for helping. Each repository has its own `CONTRIBUTING.md` with the bu
 3. Run the project's checks (formatting, linting, tests) before you push.
 4. Open a pull request and describe what changed and why, and how you tested it.
 
-The default branches of Paranoia and LemonSees require a reviewed pull request, signed commits and linear history. Maintainers squash-merge, so your own commits do not need to be signed.
+The default branches of Terrako and Glinko require a reviewed pull request, signed commits and linear history. Maintainers squash-merge, so your own commits do not need to be signed.
 
 ## What we will not merge
 
