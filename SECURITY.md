@@ -1,38 +1,28 @@
 # Security Policy — Altumptic
 
-## Reporting a Vulnerability
+## Reporting a vulnerability
 
-If you discover a security vulnerability in any Altumptic project,
-please report it responsibly:
+Please report privately. **Do not** open a public issue for a security problem.
 
-- **GitHub**: Use [GitHub Security Advisories](https://github.com/Altumptic/.github/security/advisories/new)
-- **Twitter/X**: [@thefear078](https://x.com/thefear078)
+- **GitHub:** "Report a vulnerability" on the Security tab of the affected repository.
+- **Email:** [security@altumptic.com](mailto:security@altumptic.com).
+- **Encryption:** the [Altumptic Security PGP key](https://altumptic.com/.well-known/pgp-key.txt),
+  fingerprint `36E6 4B62 5FF7 D266 0A12 A4FF 0718 3BF4 7A34 168C`.
+  It replaced the key `117B … 0CA6` on 27 December 2026; do not encrypt to the old one.
 
-**Do NOT** open public issues for security vulnerabilities.
+The full policy, with scope and safe harbour: <https://altumptic.com/security>.
 
-## Supported Versions
+## What happens next
 
-Only the latest release of each project is supported with security updates.
+A first answer within 72 hours (target; up to 3 business days on weekends and public holidays).
+Publication after 90 days.
 
-## Response Timeline
+## Supported versions
 
-| Step | Timeline |
-|------|----------|
-| Acknowledgment | 48 hours |
-| Initial Assessment | 7 days |
-| Patch Release | 90 days |
+Support for Noro, Glinko, Terrako and Skytropic ends on **31 December 2026**: after that day there are
+no new versions and no security fixes. [What ends and why](https://altumptic.com/2027#tools).
 
-## Authorship & Brand
+## Authorship and brand
 
-All Altumptic projects are created and maintained by
-**[@thefear078](https://github.com/thefear078)** (© Altumptic).
-
-Unauthorized use of the Altumptic brand, logo, or identity is prohibited.
-
-## Security Best Practices
-
-- All commits must be signed (`--gpg-sign` or `--signoff`).
-- Branch protection rules are enforced on all production branches.
-- PR reviews are required before merging.
-- Force pushes and branch deletions are blocked.
-- Dependabot alerts and secret scanning are enabled.
+Altumptic projects are created and maintained by [@thefear078](https://github.com/thefear078).
+What is ours, signed with the key above: <https://altumptic.com/.well-known/projects.txt>.
