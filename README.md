@@ -1,5 +1,7 @@
-# Altumptic · org meta
+# Altumptic · default community files
 
-This repository holds the [organization profile README](profile/README.md) shown on [github.com/Altumptic](https://github.com/Altumptic).
+The files here apply to every [Altumptic](https://altumptic.com) repository that has none of its own.
 
-Product discussion belongs in [**community**](https://github.com/Altumptic/community/discussions).
+- [Security policy](SECURITY.md)
+- [Contributing](CONTRIBUTING.md)
+- [Code of conduct](CODE_OF_CONDUCT.md)
